@@ -1,6 +1,9 @@
 ---
 name: bone-http
 description: "Handles HTTP operations, middleware stack, and HTTP response types in Bone Framework applications using delboy1978uk/bone-http package with PSR-7/15 integration."
+packages:
+  - name: delboy1978uk/bone-http
+    version: v2.10.0
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "http", "middleware", "psr-7", "psr-15"]

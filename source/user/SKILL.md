@@ -1,6 +1,9 @@
 ---
 name: user
 description: "Handles user management in Bone Framework applications including authentication, registration, and session management."
+packages:
+  - name: delboy1978uk/user
+    version: v4.11.5
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "user", "authentication", "session", "login", "registration"]

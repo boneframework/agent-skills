@@ -1,6 +1,9 @@
 ---
 name: image
 description: "Handles image processing in Bone Framework applications using delboy1978uk/image package for PHP GD-based image manipulation."
+packages:
+  - name: delboy1978uk/image
+    version: v2.6.2
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "image", "gd", "manipulation", "resize", "crop"]

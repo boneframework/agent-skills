@@ -1,6 +1,9 @@
 ---
 name: bone-controller
 description: "Provides base Controller class with common traits for dependency injection, translation, view rendering, and serialization in Bone Framework applications."
+packages:
+  - name: delboy1978uk/bone-controller
+    version: v1.7.7
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "controller", "mvc", "traits", "di"]

@@ -1,6 +1,9 @@
 ---
 name: skeleton
 description: "Handles Bone Framework skeleton project setup and development using boneframework/skeleton for rapid application development."
+packages:
+  - name: boneframework/skeleton
+    version: v3.11.12
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "skeleton", "project-template", "boilerplate", "setup"]

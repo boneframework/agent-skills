@@ -1,6 +1,9 @@
 ---
 name: icon
 description: "Handles icon rendering and Font Awesome integration in Bone Framework applications using delboy1978uk/icon package for generating Font Awesome icons."
+packages:
+  - name: delboy1978uk/icon
+    version: v1.2.2
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "icon", "font-awesome", "icons", "ui"]

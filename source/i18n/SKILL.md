@@ -1,6 +1,9 @@
 ---
 name: bone-i18n
 description: "Handles internationalization and translation in Bone Framework applications using delboy1978uk/bone-i18n package with Gettext support and Symfony Translation integration."
+packages:
+  - name: delboy1978uk/bone-i18n
+    version: v1.4.5
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "i18n", "internationalization", "translation", "gettext"]

@@ -1,6 +1,9 @@
 ---
 name: bone-user-api
 description: "Handles REST API endpoints for user management in Bone Framework applications using delboy1978uk/bone-user-api package with OAuth2 integration."
+packages:
+  - name: delboy1978uk/bone-user-api
+    version: v1.7.12
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "api", "rest", "user-api", "oauth2", "json"]

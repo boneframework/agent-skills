@@ -1,6 +1,9 @@
 ---
 name: bone-framework-core
 description: Provides expert-level knowledge and procedural guidance for working with the Bone Framework core in PHP, including setup, package registration, routing, configuration, and best practices for building web applications. Use this skill when tasked with building, maintaining, or extending PHP applications using Bone Framework, such as initializing projects, configuring components, or integrating packages.
+packages:
+  - name: boneframework/bone
+    version: v3.13.2
 metadata:
   author: Bone Framework Team
   version: "1.0"

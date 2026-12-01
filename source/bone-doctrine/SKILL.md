@@ -1,6 +1,9 @@
 ---
 name: "bone-doctrine"
 description: "Handles database operations, entities, migrations, and fixtures in Bone Framework applications using delboy1978uk/bone-doctrine."
+packages:
+  - name: delboy1978uk/bone-doctrine
+    version: v2.15.3
 version: "1.0.0"
 author: "Agent Zero"
 tags: ["php", "bone-framework", "doctrine", "orm", "database", "migrations", "fixtures"]

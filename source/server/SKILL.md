@@ -1,6 +1,9 @@
 ---
 name: bone-server
 description: "Handles server configuration, environment detection, and site configuration in Bone Framework applications using delboy1978uk/bone-server package with PSR-7 integration."
+packages:
+  - name: delboy1978uk/bone-server
+    version: v1.3.1
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "server", "environment", "configuration", "site-config"]
