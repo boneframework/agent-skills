@@ -1,6 +1,9 @@
 ---
 name: barnacle
 description: "Handles the Barnacle dependency injection container with PSR-11 implementation for Bone Framework applications."
+packages:
+  - name: delboy1978uk/barnacle
+    version: v2.5.3
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "barnacle", "dependency-injection", "container", "psr-11"]

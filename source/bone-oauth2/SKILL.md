@@ -1,6 +1,9 @@
 ---
 name: bone-oauth2
 description: "Handles OAuth2 integration in Bone Framework applications using delboy1978uk/bone-oauth2 package for OAuth2 server implementation including authorization and resource server functionality."
+packages:
+  - name: delboy1978uk/bone-oauth2
+    version: v1.10.1
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "oauth2", "authentication", "authorization", "tokens", "api"]

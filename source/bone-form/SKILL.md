@@ -1,6 +1,9 @@
 ---
 name: bone-form
 description: "Handles form creation, validation, rendering, and file uploads in Bone Framework applications using delboy1978uk/form package with Laminas Validator integration."
+packages:
+  - name: delboy1978uk/form
+    version: v2.8.0
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "form", "validation", "renderer", "laminas"]

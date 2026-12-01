@@ -1,6 +1,9 @@
 ---
 name: bone-user
 description: "Handles user management in Bone Framework applications using delboy1978uk/bone-user package including authentication, authorization, registration, and profile management."
+packages:
+  - name: delboy1978uk/bone-user
+    version: v2.6.0
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "user", "authentication", "authorization", "registration", "login", "profile"]

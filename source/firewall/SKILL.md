@@ -1,6 +1,9 @@
 ---
 name: bone-firewall
 description: "Handles route-based firewall and middleware management in Bone Framework applications using delboy1978uk/bone-firewall package with route blocking and per-route middleware support."
+packages:
+  - name: delboy1978uk/bone-firewall
+    version: v1.4.0
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "firewall", "security", "middleware", "acl"]

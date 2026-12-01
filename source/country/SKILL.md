@@ -1,6 +1,9 @@
 ---
 name: country
 description: "Handles country data and country selection in Bone Framework applications."
+packages:
+  - name: delboy1978uk/country
+    version: v2.6.0
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "country", "location", "billing", "shipping"]

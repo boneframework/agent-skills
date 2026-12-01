@@ -1,6 +1,9 @@
 ---
 name: bone-settings
 description: "Handles settings management in Bone Framework applications using delboy1978uk/bone-settings package for generic settings storage with Doctrine ORM support."
+packages:
+  - name: delboy1978uk/bone-settings
+    version: v1.3.0
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "settings", "configuration", "database", "options"]

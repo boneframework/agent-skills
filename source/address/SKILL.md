@@ -1,6 +1,9 @@
 ---
 name: address
 description: "Handles Address entity management including street addresses, cities, states, countries, and postal codes in Bone Framework applications."
+packages:
+  - name: delboy1978uk/bone-address
+    version: v2.2.3
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "address", "location", "billing", "shipping"]

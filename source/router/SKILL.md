@@ -1,6 +1,9 @@
 ---
 name: bone-router
 description: "Handles routing and URL generation in Bone Framework applications using delboy1978uk/bone-router package with League Router integration and route management features."
+packages:
+  - name: delboy1978uk/bone-router
+    version: v1.7.9
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "routing", "router", "routes", "urls"]

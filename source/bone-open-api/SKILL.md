@@ -1,6 +1,9 @@
 ---
 name: bone-open-api
 description: "Handles OpenAPI/Swagger documentation and API specification in Bone Framework applications using delboy1978uk/bone-open-api package for TypeSpec-based API documentation."
+packages:
+  - name: delboy1978uk/bone-open-api
+    version: v2.0.9
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "openapi", "swagger", "api", "documentation", "typespec"]

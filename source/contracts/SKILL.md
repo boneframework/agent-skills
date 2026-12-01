@@ -1,6 +1,9 @@
 ---
 name: bone-contracts
 description: "Provides interfaces and contracts for Bone Framework packages including container, service, and registration interfaces."
+packages:
+  - name: boneframework/contracts
+    version: v1.8.3
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "contracts", "interfaces", "psr", "di"]

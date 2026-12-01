@@ -1,6 +1,9 @@
 ---
 name: "bone-skeleton"
 description: "Bone Framework skeleton application - a fresh, ready-to-use PHP framework installation with PSR-7/11/15 support, and modular package architecture. Use when setting up new Bone Framework projects or working with Bone Framework applications."
+packages:
+  - name: boneframework/skeleton
+    version: v3.11.12
 version: "1.0.0"
 author: "Agent Zero Team"
 tags: ["php", "framework", "bone", "psr", "docker", "lamp", "skeleton", "bone"]

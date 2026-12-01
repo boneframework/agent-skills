@@ -1,6 +1,9 @@
 ---
 name: bone-passport
 description: "Handles role-based access control (ACL) and permissions in Bone Framework applications using delboy1978uk/bone-passport package for securing routes based on user roles and entity-specific permissions."
+packages:
+  - name: delboy1978uk/bone-passport
+    version: v1.0.7
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "acl", "roles", "permissions", "passport", "authorization"]

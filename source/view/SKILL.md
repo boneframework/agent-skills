@@ -1,6 +1,9 @@
 ---
 name: bone-view
 description: "Handles view rendering, templates, layout management, and view helpers in Bone Framework applications using league/plates and Bone View package."
+packages:
+  - name: delboy1978uk/bone-view
+    version: v1.10.3
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "view", "templates", "plates", "layout", "helpers"]

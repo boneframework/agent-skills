@@ -1,6 +1,9 @@
 ---
 name: person
 description: "Handles Person entity management including personal information, addresses, and contact details in Bone Framework applications."
+packages:
+  - name: delboy1978uk/person
+    version: v6.8.2
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "person", "entity", "contact", "profile"]

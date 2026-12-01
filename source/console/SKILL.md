@@ -1,6 +1,9 @@
 ---
 name: bone-console
 description: "Handles CLI commands and console operations in Bone Framework applications using delboy1978uk/bone-console package with Symfony Console integration."
+packages:
+  - name: delboy1978uk/bone-console
+    version: v1.8.8
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "cli", "console", "commands", "artisan"]

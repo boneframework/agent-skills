@@ -1,6 +1,9 @@
 ---
 name: bone-session
 description: "Handles secure session management in Bone Framework applications using delboy1978uk/session package with IP checking, session rotation, and hijack prevention."
+packages:
+  - name: delboy1978uk/session
+    version: v1.8.1
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "session", "security", "authentication"]
