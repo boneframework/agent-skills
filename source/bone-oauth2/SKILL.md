@@ -3,7 +3,7 @@ name: bone-oauth2
 description: "Handles OAuth2 integration in Bone Framework applications using delboy1978uk/bone-oauth2 package for OAuth2 server implementation including authorization and resource server functionality."
 packages:
   - name: delboy1978uk/bone-oauth2
-    version: v1.10.1
+    version: v1.11.0
 version: "1.0.0"
 author: "Bone Framework Team"
 tags: ["php", "bone-framework", "oauth2", "authentication", "authorization", "tokens", "api"]
@@ -24,7 +24,14 @@ Activate this skill when implementing OAuth2 authorization and resource server i
 - **Package**: `delboy1978uk/bone-oauth2`
 - **License**: MIT
 - **PHP Version**: ^8.2
-- **Dependencies**: bone-doctrine, bone-user, league/oauth2-server, laminas-diactoros
+- **Dependencies**: bone-doctrine, bone-user, league/oauth2-server ^9.0, laminas-diactoros
+## Upgrading to 1.11 (league/oauth2-server 9)
+bone-oauth2 v1.11.0 moves to league/oauth2-server v9. Nothing changes for apps that only use the package, but anything that extends or implements the package's entities and repositories must follow v9's new signatures.
+- `AccessTokenRepository::persistNewAccessToken()` and `RefreshTokenRepository::persistNewRefreshToken()` return `void`; `revokeRefreshToken()` returns `void`.
+- `ScopeRepository::finalizeScopes()` gains a trailing `?string $authCodeId = null`.
+- `AccessToken::addScope()` returns `void`; `setUserIdentifier(string $identifier)`; `getUserIdentifier(): ?string` (stored as int, returned as a string).
+- `AuthCode::setIdentifier(string)`; `Client` and `OAuthUser` follow v9's interfaces.
+- `AuthServerMiddleware`'s constructor no longer takes a `UserService` (now: view, session manager, authorization server, permission service) — only matters to code that builds it itself instead of using the container.
 
 ## Installation
 
